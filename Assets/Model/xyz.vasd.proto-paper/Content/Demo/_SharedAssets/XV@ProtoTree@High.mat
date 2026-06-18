@@ -118,6 +118,7 @@ Material:
     - _Leaves: {r: 0.018796705, g: 0.4528302, b: 0.38049126, a: 1}
     - _Trunk: {r: 0.6037736, g: 0.08771803, b: 0.14073035, a: 1}
   m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!114 &544903885151291476
 MonoBehaviour:
   m_ObjectHideFlags: 11
@@ -130,7 +131,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  version: 7
+  version: 9
 --- !u!114 &4162623949866765884
 MonoBehaviour:
   m_ObjectHideFlags: 11
